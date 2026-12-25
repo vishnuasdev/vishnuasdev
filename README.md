@@ -6,7 +6,7 @@
 
 🌐 Connect & Links
 
-* 🌐 **Portfolio:** [vishnuasdev.github.io](https://vishnuasdev.github.io/vishnuasdev/portfolio)
+* 🌐 **Portfolio:** [vishnuasdev.github.io](https://vishnuasdev.github.io/vishnuasdev)
 * 💼 **LinkedIn:** [linkedin.com/in/vishnuasdev](https://www.linkedin.com/in/vishnuasdev)
 * 📧 **Email:** [vishnuveerappan21@gmail.com](mailto:vishnuveerappan21@gmail.com)
 
