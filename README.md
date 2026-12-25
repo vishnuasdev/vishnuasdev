@@ -62,7 +62,7 @@ An enterprise-oriented car rental management platform designed to streamline veh
 - Image storage and retrieval using database BLOB storage.
 - RESTful API integration between React frontend and Spring Boot backend.
 
-**Source Code:** [View Project on GitHub](https://github.com/vishnuasdev/my_projects/)
+**Source Code:** [View Project on GitHub](https://github.com/vishnuasdev/carrentalservice)
 
 ---
 
